@@ -3,20 +3,19 @@
 
 #include <QWidget>
 #include <QMessageBox>
+#include <QCoreApplication>
 #include <QtSerialPort>
 #include <QtSerialPort/QSerialPortInfo>
-#include <qtimer.h>
 #include <QSqlQuery>
 #include <QtSql>
-#include <qsqldatabase.h>
+#include <QSqlDatabase>
+#include <QMap>
 
-#include <QtWidgets/QApplication>
-#include <QtWidgets/QMainWindow>
 #include <QtCharts/QChart>
 #include <QtCharts/QChartView>
 #include <QtCharts/QLineSeries>
 
-#include <qgridlayout.h>
+#include <QGridLayout>
 
 QT_BEGIN_NAMESPACE
 namespace Ui { class Widget; }

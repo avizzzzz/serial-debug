@@ -1,37 +1,37 @@
-# Serial Port Debug Assistant
+# 串口调试助手
 
-A Qt-based serial port debugging tool with real-time data visualization.
+基于 Qt 的串口调试工具，支持实时数据可视化图表。
 
-## Features
+## 功能特性
 
-- Serial port discovery and enumeration
-- Configurable baud rate, data bits, stop bits, parity
-- Real-time data reception and hex display
-- Hex data transmission
-- Received data stored in local SQLite database
-- Real-time data chart visualization (Qt Charts)
+- 串口自动发现与枚举
+- 可配置波特率、数据位、停止位、校验位
+- 实时接收数据并显示
+- 十六进制数据发送
+- 接收数据自动存入本地 SQLite 数据库
+- 基于 Qt Charts 的实时数据折线图
 
-## Requirements
+## 环境要求
 
-- Qt 5.12+ (Core, Gui, SerialPort, Sql, Charts, Widgets modules)
-- C++11 or later
+- Qt 5.12+ (Core, Gui, SerialPort, Sql, Charts, Widgets 模块)
+- C++11 或更高版本
 
-## Build
+## 构建
 
 ```bash
 qmake SComAssistant/SComAssistant.pro
 make
 ```
 
-## Usage
+## 使用说明
 
-1. Click "搜索串口" to discover available serial ports
-2. Configure baud rate, data bits, stop bits, and parity
-3. Click "打开串口" to connect
-4. Send hex data via the input field and "发送" button
-5. Switch to the second tab to view data charts
+1. 点击"检测串口"扫描可用串口
+2. 配置波特率、数据位、停止位、校验位
+3. 点击"打开串口"建立连接
+4. 在输入框中输入十六进制数据，点击"发送"
+5. 切换到"数据"标签页查看接收数据统计图表
 
-## Project Structure
+## 项目结构
 
 ```
 serial-debug/
@@ -39,12 +39,12 @@ serial-debug/
 ├── LICENSE
 ├── .gitignore
 └── SComAssistant/
-    ├── SComAssistant.pro  # Qt project file
-    ├── main.cpp           # Entry point
-    ├── widget.h/cpp       # Main widget (serial logic + charts)
-    └── widget.ui          # UI layout file
+    ├── SComAssistant.pro  # Qt 项目文件
+    ├── main.cpp           # 程序入口
+    ├── widget.h/cpp       # 主界面（串口逻辑 + 图表）
+    └── widget.ui          # UI 布局文件
 ```
 
-## License
+## 开源协议
 
 MIT
